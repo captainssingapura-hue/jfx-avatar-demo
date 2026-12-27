@@ -5,12 +5,13 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>melons.innocent.demos</groupId>
-        <artifactId>integrated-demos</artifactId>
+        <groupId>com.example.fxsuite</groupId>
+        <artifactId>jfx-avatar-demo</artifactId>
         <version>0.1.0-SNAPSHOT</version>
-        <relativePath>../../worlds/integrated-demos/pom.xml</relativePath>
+        <relativePath>../pom.xml</relativePath>
     </parent>
 
+    <groupId>melons.innocent.demos</groupId>
     <artifactId>the-buildings</artifactId>
     <packaging>jar</packaging>
 
@@ -31,12 +32,18 @@
         <dependency>
             <groupId>com.example.fxsuite</groupId>
             <artifactId>fxsuite-campus-hq</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.example.fxsuite.bay</groupId>
             <artifactId>bay-buildings</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- to go up to each of them and into it, as whoever offers them has it done -->
+        <dependency>
+            <groupId>com.example.fxsuite</groupId>
+            <artifactId>building-scenes</artifactId>
+            <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

@@ -5,12 +5,13 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>melons.innocent.demos</groupId>
-        <artifactId>integrated-demos</artifactId>
+        <groupId>com.example.fxsuite</groupId>
+        <artifactId>jfx-avatar-demo</artifactId>
         <version>0.1.0-SNAPSHOT</version>
-        <relativePath>../../../worlds/integrated-demos/pom.xml</relativePath>
+        <relativePath>../../pom.xml</relativePath>
     </parent>
 
+    <groupId>melons.innocent.demos</groupId>
     <artifactId>the-melons-village</artifactId>
 
     <properties>
@@ -76,12 +77,12 @@
         <dependency>
             <groupId>melons.innocent.testkit</groupId>
             <artifactId>tk-road</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <dependency>
             <groupId>com.example.fxsuite.vulkan</groupId>
             <artifactId>vk-onfoot</artifactId>
-            <version>${vulkan.version}</version>
+            <version>${engine.version}</version>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

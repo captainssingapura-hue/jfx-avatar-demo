@@ -5,12 +5,13 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>melons.innocent.demos</groupId>
-        <artifactId>integrated-demos</artifactId>
+        <groupId>com.example.fxsuite</groupId>
+        <artifactId>jfx-avatar-demo</artifactId>
         <version>0.1.0-SNAPSHOT</version>
-        <relativePath>../../../worlds/integrated-demos/pom.xml</relativePath>
+        <relativePath>../../pom.xml</relativePath>
     </parent>
 
+    <groupId>melons.innocent.demos</groupId>
     <artifactId>the-forest-road</artifactId>
     <packaging>jar</packaging>
 

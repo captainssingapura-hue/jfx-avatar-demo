@@ -4,6 +4,13 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
+    <parent>
+        <groupId>com.example.fxsuite</groupId>
+        <artifactId>jfx-avatar-demo</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
     <groupId>com.example.fxsuite.qingming</groupId>
     <artifactId>qingming</artifactId>
     <version>0.1.0-SNAPSHOT</version>
@@ -20,8 +27,6 @@
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <!-- the engine's release the world is built on: the one place it is said -->
-        <engine.version>0.1.0-SNAPSHOT</engine.version>
         <!-- left out of the everyday build; -DexcludedGroups=none runs them too -->
         <excludedGroups>slow</excludedGroups>
     </properties>
@@ -38,7 +43,7 @@
             <dependency>
                 <groupId>com.example.fxsuite</groupId>
                 <artifactId>fxsuite-avatar-demo</artifactId>
-                <version>${engine.version}</version>
+                <version>${project.version}</version>
             </dependency>
             <!-- how the Chinese build: the Song's bridge and shophouse -->
             <dependency>

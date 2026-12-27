@@ -17,13 +17,13 @@ It needs Java 25 and Maven. From the repository's root, the engine and the bay t
 mvn install
 ```
 
-Or the bay alone, once the engine's libraries are installed (add `-o` to stay offline):
+Or the bay alone, with what it is built on here (add `-o` to stay offline):
 
 ```
-mvn -f old/marina-bay/pom.xml install
+mvn -pl marina-bay/bay-world,marina-bay/bay-terrain -am install
 ```
 
-Either way the bay's jar is `old/marina-bay/bay-world/target/marina-bay.jar`. Close a running copy before rebuilding:
+Either way the bay's jar is `marina-bay/bay-world/target/marina-bay.jar`. Close a running copy before rebuilding:
 a running jar is locked.
 
 ## Launch
@@ -33,7 +33,7 @@ From the repository's root.
 **The bay**, played: the bay with all its towers in the engine's game.
 
 ```
-java -jar old/marina-bay/bay-world/target/marina-bay.jar bay
+java -jar marina-bay/bay-world/target/marina-bay.jar bay
 ```
 
 The avatar starts by the water, facing Marina Bay Sands. The business district lies to the south-west, Marina Centre
@@ -43,7 +43,7 @@ choice of demos. The full list of controls is in the [avatar demo's README](../a
 **The bay's bench**: one tower at a time, where it stands, to look at and look into.
 
 ```
-java -jar old/marina-bay/bay-world/target/marina-bay.jar
+java -jar marina-bay/bay-world/target/marina-bay.jar
 ```
 
 Choose a tower, cut it away over any storey, take its glass off, show the others round it. Its figures (storeys,
@@ -53,12 +53,12 @@ lifts at work.
 **The tower bench**: the engine's own bench, with the bay's towers offered among its generic ones.
 
 ```
-java -jar old/marina-bay/bay-world/target/marina-bay.jar towers
+java -jar marina-bay/bay-world/target/marina-bay.jar towers
 ```
 
 ### Options
 
-Set before `-jar`, for example `java -Dbay.tower=67 -Dbay.others=true -jar old/marina-bay/bay-world/target/marina-bay.jar`.
+Set before `-jar`, for example `java -Dbay.tower=67 -Dbay.others=true -jar marina-bay/bay-world/target/marina-bay.jar`.
 
 | Option | For | What it does |
 |---|---|---|
@@ -76,7 +76,7 @@ Set before `-jar`, for example `java -Dbay.tower=67 -Dbay.others=true -jar old/m
 For example, turning toward the business district and saving what is seen:
 
 ```
-java -Davatar.script="@120+^12:1;:15" -Davatar.snapshot=bay.png -jar old/marina-bay/bay-world/target/marina-bay.jar bay
+java -Davatar.script="@120+^12:1;:15" -Davatar.snapshot=bay.png -jar marina-bay/bay-world/target/marina-bay.jar bay
 ```
 
 ## How it is laid out
@@ -113,9 +113,10 @@ where one of its floors is. Every tower is checked for the same things:
 
 ## Rules it keeps
 
-- **Nothing outside `old/marina-bay/` is changed.** What the bay finds wrong or missing in the engine, it reports to the
+- **Nothing outside `marina-bay/` is changed.** What the bay finds wrong or missing in the engine, it reports to the
   lab that owns it, and works with what it has until the fix is released.
-- **The engine is pinned in one place**: `engine.version` in `old/marina-bay/pom.xml`.
+- **The engine is pinned in one place**, for the bay and all that is beside it: `engine.version` in the `pom.xml` at the
+  top. The avatar demo and the lifts and buildings labs are beside it here, and built with it.
 - **No class is longer than 250 lines.**
 - **Map data**: the land, the roads and the towers' outlines are derived from OpenStreetMap. Map data (c)
   OpenStreetMap contributors, available under the Open Database License (ODbL).

@@ -31,10 +31,10 @@ Java 25 and Maven. From the repository's root:
 mvn install
 ```
 
-or the world alone, once the engine is installed: `mvn -f old/qingming/pom.xml install`. Then:
+or the world alone, with what it is built on here: `mvn -pl qingming/qm-world -am install`. Then:
 
 ```
-java -jar old/qingming/qm-world/target/qingming.jar
+java -jar qingming/qm-world/target/qingming.jar
 ```
 
 The avatar starts on the street north of the bridge. Press J to put on the jet-pack and F to fly. The gate is 540 m
@@ -82,6 +82,6 @@ var shops = reach.with(new SongShopHouse());
 shops.at("shop north 1", x, z, 180, new ShopHouseSpec<>(3, 360, 600, Roofing.TILE));
 ```
 
-The implementations are the Song's own, in `building/building-chinese`: each a function of its specification, its type
+The implementations are the Song's own, in the engine's `building-chinese`: each a function of its specification, its type
 saying the thing, the civilization and the era. What each builds is said in the taxonomy's terms and checked: a shop has
 a way in, a crossing has two ends.

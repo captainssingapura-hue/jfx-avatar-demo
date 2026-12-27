@@ -5,12 +5,13 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>melons.innocent.demos</groupId>
-        <artifactId>integrated-demos</artifactId>
+        <groupId>com.example.fxsuite</groupId>
+        <artifactId>jfx-avatar-demo</artifactId>
         <version>0.1.0-SNAPSHOT</version>
-        <relativePath>../../../worlds/integrated-demos/pom.xml</relativePath>
+        <relativePath>../../pom.xml</relativePath>
     </parent>
 
+    <groupId>melons.innocent.demos</groupId>
     <artifactId>the-melon-town</artifactId>
     <packaging>jar</packaging>
 
@@ -26,19 +27,19 @@
         <dependency>
             <groupId>com.example.fxsuite</groupId>
             <artifactId>building-scene</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <!-- the doors hung in its doorways -->
         <dependency>
             <groupId>com.example.fxsuite</groupId>
             <artifactId>building-scenes</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <!-- the figure's hands, kept in step with the walk -->
         <dependency>
             <groupId>melons.innocent.testkit</groupId>
             <artifactId>tk-umbrella</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <dependency>
             <groupId>com.example.fxsuite.vulkan</groupId>
@@ -48,30 +49,30 @@
         <dependency>
             <groupId>melons.innocent.core</groupId>
             <artifactId>core-moves</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <dependency>
             <groupId>melons.innocent.core</groupId>
             <artifactId>core-index</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <!-- sub-worlds, and what each feeds an engine by the pair of their kinds -->
         <dependency>
             <groupId>melons.innocent.core</groupId>
             <artifactId>core-subworld</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <!-- the free camera the town is looked round with -->
         <dependency>
             <groupId>com.example.fxsuite.vulkan</groupId>
             <artifactId>vk-flight</artifactId>
-            <version>${vulkan.version}</version>
+            <version>${engine.version}</version>
         </dependency>
         <!-- the walk engines, and what a figure kept on its feet is in -->
         <dependency>
             <groupId>com.example.fxsuite.vulkan</groupId>
             <artifactId>vk-onfoot</artifactId>
-            <version>${vulkan.version}</version>
+            <version>${engine.version}</version>
         </dependency>
         <!-- the village's way of standing a building and drawing it, used as it is -->
         <dependency>
@@ -88,18 +89,18 @@
         <dependency>
             <groupId>com.example.fxsuite</groupId>
             <artifactId>building-generic</artifactId>
-            <version>${buildings.version}</version>
+            <version>${engine.version}</version>
         </dependency>
         <!-- the road works' streets and bridges -->
         <dependency>
-            <groupId>com.example.fxsuite</groupId>
+            <groupId>melons.innocent.road</groupId>
             <artifactId>road-surface</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <dependency>
-            <groupId>com.example.fxsuite</groupId>
+            <groupId>melons.innocent.road</groupId>
             <artifactId>road-bridges</artifactId>
-            <version>0.1.0-SNAPSHOT</version>
+            <version>${engine.version}</version>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

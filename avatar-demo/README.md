@@ -331,8 +331,8 @@ engines, one for the Gatling guns), and a fourth on the vehicles' models.
 From the repository root:
 
 ```bash
-mvn -pl old/avatar-demo -am package
-java -jar old/avatar-demo/target/avatar-demo.jar
+mvn -pl avatar-demo -am package
+java -jar avatar-demo/target/avatar-demo.jar
 ```
 
 It opens on a choice of seven demos (`Demo.playable`), the **town** first: its buildings round the
@@ -466,7 +466,7 @@ back, and left and right match the screen.
 The sounds are worked on apart from the game, on a bench of their own:
 
 ```bash
-java -jar old/avatar-demo/target/avatar-demo.jar --bench
+java -jar avatar-demo/target/avatar-demo.jar --bench
 ```
 
 - Choose a profile, and every sound and loop changes character with it.
@@ -487,7 +487,7 @@ past, the jets flying by) and says which outputs this machine can open.
 The engines are worked on on a bench of their own:
 
 ```bash
-java -jar old/avatar-demo/target/avatar-demo.jar --engine
+java -jar avatar-demo/target/avatar-demo.jar --engine
 ```
 
 An engine here is not a recording sped up: its sound is made as it runs, from its revs and
@@ -557,7 +557,7 @@ stock, made the same way as they are driven ([Sound](#sound)).
 The Gatling guns are worked on on a bench of their own:
 
 ```bash
-java -jar old/avatar-demo/target/avatar-demo.jar --guns
+java -jar avatar-demo/target/avatar-demo.jar --guns
 ```
 
 A gun here is not a roar looped: its sound is made as it turns and fires (`GatlingVoice`). Its
@@ -606,7 +606,7 @@ chip's gun as ever.
 The vehicles' models are worked on on a bench of their own:
 
 ```bash
-java -jar old/avatar-demo/target/avatar-demo.jar --models
+java -jar avatar-demo/target/avatar-demo.jar --models
 ```
 
 - Put any of the game's vehicles on show on its own, drawn exactly as the game draws it (the game's
@@ -674,7 +674,7 @@ motorcycle's frame; `-Dmodel.yaw`, `-Dmodel.pitch` and `-Dmodel.distance` where 
 Buildings are shaped on a bench of their own:
 
 ```bash
-java -jar old/avatar-demo/target/avatar-demo.jar --buildings
+java -jar avatar-demo/target/avatar-demo.jar --buildings
 ```
 
 A building's shape is a `Form`: a graph of vertices, each a point with no size, and edges, each a
@@ -1143,7 +1143,7 @@ plan tab to start with.
 Land is drawn as a topographical map, on a bench of its own:
 
 ```bash
-java -jar old/avatar-demo/target/avatar-demo.jar --terrain
+java -jar avatar-demo/target/avatar-demo.jar --terrain
 ```
 
 A `Terrain` is a map: contour loops (`Contour`), each a closed line of points at a height, and spot
@@ -1321,7 +1321,7 @@ on its bridge segment as the road has it there.
 Aircraft are shaped on a bench of their own:
 
 ```bash
-java -jar old/avatar-demo/target/avatar-demo.jar --aircraft
+java -jar avatar-demo/target/avatar-demo.jar --aircraft
 ```
 
 An aircraft (`air.Craft`) is two layers: its bodies, and the solid parts fixed to them. A body is
@@ -1446,7 +1446,7 @@ A script drives the demo without a keyboard, for pictures, checks and recordings
 real mouse alone, and plays no sound unless `-Davatar.audio` names an output.
 
 ```bash
-java -Davatar.script="J;F;SPACE:1.2;W+@90:2" -Davatar.snapshot=out.png -jar old/avatar-demo/target/avatar-demo.jar
+java -Davatar.script="J;F;SPACE:1.2;W+@90:2" -Davatar.snapshot=out.png -jar avatar-demo/target/avatar-demo.jar
 ```
 
 - **Parts** are separated by `;`. Each holds its keys (joined by `+`) for its seconds, so
@@ -1495,7 +1495,7 @@ java -Davatar.script="J;F;SPACE:1.2;W+@90:2" -Davatar.snapshot=out.png -jar old/
   checking it without speakers:
 
 ```bash
-java -Davatar.audio=record -Davatar.record=flight.wav -Davatar.script="W+SHIFT:1.6;J:0.6;F:0.3;SPACE:1.2;W:2.5;CONTROL:3.5;:1" -Davatar.snapshot=flight.png -jar old/avatar-demo/target/avatar-demo.jar
+java -Davatar.audio=record -Davatar.record=flight.wav -Davatar.script="W+SHIFT:1.6;J:0.6;F:0.3;SPACE:1.2;W:2.5;CONTROL:3.5;:1" -Davatar.snapshot=flight.png -jar avatar-demo/target/avatar-demo.jar
 ```
 
 ## How the code is layered
